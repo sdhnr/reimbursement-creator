@@ -1,0 +1,16 @@
+{
+  "name": "reimbursement-creator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline receipt OCR, expense tracking and editable DOCX reimbursement generation",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/parser.test.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "tesseract.js": "5.1.1",
+    "tesseract.js-core": "5.1.1"
+  }
+}

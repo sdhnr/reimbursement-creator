@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.docx
+*.pdf
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.zip
+*.log
+*Backup*.json
+*backup*.json
+.env
+.DS_Store
